@@ -1,0 +1,2 @@
+No progress.
+I'm having trouble trying to find ways to create an API and getting the code for API's. I've been looking to try and get the API from major clothing websites like F21, UO, and Target but I'm having trouble getting the code to get the merchandise.
