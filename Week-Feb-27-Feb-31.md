@@ -1,0 +1,1 @@
+I found a website to get the api for froogle. I've copied the coding for it, I just need to make sure it works for clothing and accessories. My main goal is getting the clothing and cleaning up my layout for next week.
